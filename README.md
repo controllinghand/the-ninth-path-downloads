@@ -24,6 +24,10 @@ Not sure which Mac you have? Apple menu → **About This Mac**: "Chip: Apple M�
 1. **While downloading**, Edge or Chrome may say the file "isn't commonly downloaded" or "could harm your device." Click **…** next to the download → **Keep** (then **Show more** → **Keep anyway** if it asks again).
 2. **When you run the Setup file**, a blue "Windows protected your PC" box may appear. Click **More info** → **Run anyway**.
 
+## 💬 Join the Discord
+
+**[discord.gg/GPygSCTRCQ](https://discord.gg/GPygSCTRCQ)**: share suggestions, report bugs, swap strategy, and hear about new versions first. There's a **💬 Discord** button on the game's title menu too.
+
 ## Playing
 - **⚙ Settings** (title screen or ☰ Menu): volume, full screen, quit. Full screen: **Ctrl+⌘+F** on a Mac, **F11** on Windows; **Esc** leaves it.
 - When a new version comes out, the title menu tells you, with a button to this page.
