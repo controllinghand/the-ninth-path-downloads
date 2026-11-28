@@ -30,7 +30,7 @@ Not sure which Mac you have? Apple menu → **About This Mac**: "Chip: Apple M�
 
 ## Playing
 - **⚙ Settings** (title screen or ☰ Menu): volume, full screen, quit. Full screen: **Ctrl+⌘+F** on a Mac, **F11** on Windows; **Esc** leaves it.
-- When a new version comes out, the title menu tells you, with a button to this page.
+- **Updates install themselves** (from v73 on): when a new version comes out, it downloads in the background and the title menu shows **Restart to update**. If you don't restart, it installs the next time you quit. (v72 and older show a notice with a button to this page: download v73 once by hand, and every version after arrives by itself.)
 - Your progress (stars, unlocked heroes, the Bestiary) is saved on your computer.
 
 This page only hosts the downloads. The game is a work in progress, so expect new Days, heroes and fixes in each version.
