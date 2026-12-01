@@ -11,9 +11,9 @@ An original roguelike deckbuilder. Carry the Light across the Dawnmarch as a Wat
 <!-- downloads -->
 | Computer | Download |
 |---|---|
-| Mac with Apple Silicon (M1, M2, M3, M4…) | **[⬇ Mac (Apple Silicon), v83](https://github.com/controllinghand/the-ninth-path-downloads/releases/download/v83/The-Ninth-Path-v83-Mac-Apple-Silicon.dmg)** |
-| Mac with Intel | **[⬇ Mac (Intel), v83](https://github.com/controllinghand/the-ninth-path-downloads/releases/download/v83/The-Ninth-Path-v83-Mac-Intel.dmg)** |
-| Windows PC | **[⬇ Windows, v83](https://github.com/controllinghand/the-ninth-path-downloads/releases/download/v83/The-Ninth-Path-v83-Windows-Setup.exe)** |
+| Mac with Apple Silicon (M1, M2, M3, M4…) | **[⬇ Mac (Apple Silicon), v84](https://github.com/controllinghand/the-ninth-path-downloads/releases/download/v84/The-Ninth-Path-v84-Mac-Apple-Silicon.dmg)** |
+| Mac with Intel | **[⬇ Mac (Intel), v84](https://github.com/controllinghand/the-ninth-path-downloads/releases/download/v84/The-Ninth-Path-v84-Mac-Intel.dmg)** |
+| Windows PC | **[⬇ Windows, v84](https://github.com/controllinghand/the-ninth-path-downloads/releases/download/v84/The-Ninth-Path-v84-Windows-Setup.exe)** |
 <!-- /downloads -->
 
 Not sure which Mac you have? Apple menu → **About This Mac**: "Chip: Apple M…" means Apple Silicon, "Processor: Intel" means Intel.
